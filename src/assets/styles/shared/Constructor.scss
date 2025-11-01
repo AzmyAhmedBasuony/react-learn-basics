@@ -1,0 +1,35 @@
+@mixin console-log-styles($bgColor) {
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    color: white;
+    background-color: $bgColor;
+}
+
+.contsructorStyles {
+    @include console-log-styles(#7a9d54);
+}
+
+.renderStyles {
+    @include console-log-styles(#f1c94b);
+}
+
+.componentDidMountStyles {
+    @include console-log-styles(#4a90e2);
+}
+
+.componentDidUpdateStyles {
+    @include console-log-styles(#9b4ade);
+}
+
+.componentWillUnmountStyles {
+    @include console-log-styles(#e24a4a);
+}
+
+.componentDidCatchStyles {
+    @include console-log-styles(#4ae2a0);
+}
+
+.componentDidMountStyles {
+    @include console-log-styles(#4a90e2);
+}
